@@ -32,9 +32,7 @@ The analysis is based on the nonlinear equilibrium equation of an elastic rod.
 The governing dimensionless differential equation is:
 
 $$
-\frac{d^2\theta}{ds^2}
--
-\lambda^2\sin(\theta+\alpha)=0
+\frac{d^2\theta}{ds^2} - \lambda^2\sin(\theta+\alpha)=0
 $$
 
 where:
@@ -136,9 +134,7 @@ At each iteration, the residual vector and Jacobian matrix are evaluated.
 The correction is obtained from:
 
 $$
-\mathbf{J}\Delta\boldsymbol{\theta}
-=
--\mathbf{R}
+\mathbf{J}\Delta\boldsymbol{\theta} = -\mathbf{R}
 $$
 
 The solution is updated until the residual satisfies the prescribed convergence tolerance.
